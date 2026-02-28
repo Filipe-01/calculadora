@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+ {% block content %}
+  <h1>historico</h1>
+ 
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">First</th>
+      <th scope="col">Last</th>
+      <th scope="col">Handle</th>
+    </tr>
+  </thead>
+  <tbody>
+       {% for calculadora in  calculadora%}
+       
+
+    <tr>
+      <td>{{calculadora.title}}</td>
+      <td>{{calculadora.descripition}}</td>
+      <td>{{calculadora.status}}</td>
+      <td>{{calculadora.historico}}</td>
+       
+
+      {% endfor %} 
+   
+   
+   
+   
+    </tr>
+  </tbody>
+</table>
+
+
+ 
+ {% endblock content %}
+
+
+
